@@ -1,0 +1,5 @@
+{
+  "name": "grill-with-docs",
+  "version": "1.0.0",
+  "description": "Grill a plan relentlessly while building the project's glossary (CONTEXT.md) and ADRs. Includes /grill-with-docs, /grilling and /domain-modeling, from mattpocock/skills (MIT)."
+}

@@ -44,6 +44,11 @@
       "name": "dev-flow-worktree",
       "source": "./plugins/dev-flow-worktree",
       "description": "Autonomous design -> plan -> execute -> PR -> merge pipeline, isolated in a dedicated git worktree, with adversarial review at each artifact boundary"
+    },
+    {
+      "name": "grill-with-docs",
+      "source": "./plugins/grill-with-docs",
+      "description": "Grill a plan relentlessly while building the project's glossary (CONTEXT.md) and ADRs. Includes /grill-with-docs, /grilling and /domain-modeling, from mattpocock/skills (MIT)."
     }
   ]
 }

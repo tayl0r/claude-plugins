@@ -35,7 +35,7 @@ MARKETPLACE = ".claude-plugin/marketplace.json"
 # #51 exists to preserve. It equals the `No author information provided` count
 # `claude plugin validate .` warns on -- Check A's marketplace<->dir bijection
 # makes the two counts identical -- but needs no validator to measure.
-EXPECTED_AUTHORLESS_PLUGINS = 8
+EXPECTED_AUTHORLESS_PLUGINS = 9
 
 # Pairs of files that must stay line-for-line parallel. Enrollment requires
 # line-for-line parallelism: this schema can only declare same-index,
